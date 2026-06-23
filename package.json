@@ -18,7 +18,7 @@
   "scripts": {
     "build": "bun build src/index.ts --target=bun --outdir=dist",
     "prepublishOnly": "bun run build",
-    "prepare": "husky",
+    "prepare": "bunx husky",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "fmt": "oxfmt",
