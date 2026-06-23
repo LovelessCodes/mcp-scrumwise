@@ -1,6 +1,6 @@
 {
   "name": "mcp-scrumwise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for the Scrumwise agile project management API",
   "homepage": "https://www.scrumwise.com/api.html",
   "license": "MIT",
